@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.env
+.env.*
+.venv/
+
+# Keep private outreach, domain records and generated copies local.
+/output/*
+!/output/audio/
+/output/audio/*
+!/output/audio/render-demo.py
